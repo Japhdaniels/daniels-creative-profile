@@ -1,5 +1,7 @@
 # Daniels Creative Profile
 
+Page d’accueil personnelle réalisée en HTML statique et Tailwind CSS, sans React ni framework de composants.
+
 Crée une page d'accueil personnelle pour un développeur front-end en devenir.
 
 Objectif :
@@ -68,11 +70,11 @@ Continue developing this project in the [Lovable editor](https://lovable.dev/pro
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Pour travailler localement, installez [Bun](https://bun.sh/), puis lancez :
 
 ```sh
 git clone <this-repository-url>
 cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
 ```
